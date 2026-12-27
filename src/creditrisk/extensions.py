@@ -147,7 +147,7 @@ def developmental_challengers(root,c,tables,lock):
             num.remove("log_income");cat.append("income_band")
         est=Pipeline([("preprocess",prep(num,cat)),("model",LogisticRegression(solver="lbfgs",max_iter=400,**lp))])
         est.fit(xx,y);row("Logistic, income bands" if band else "Logistic, continuous income",predict_raw(est,vv),detail="Matched features except income representation")
-    # Claude suggested two 66-unit layers. This is not exact original v68 TensorFlow code.
+    # The AI-assisted critique suggested two 66-unit layers. This is not exact original v68 TensorFlow code.
     mlp=MLPClassifier(hidden_layer_sizes=(66,66),learning_rate_init=.01,batch_size=250,max_iter=10,
                      alpha=0,random_state=c["seed"],early_stopping=False)
     with warnings.catch_warnings(record=True) as ws:
@@ -156,7 +156,7 @@ def developmental_challengers(root,c,tables,lock):
         nonconverged=any(issubclass(w.category,ConvergenceWarning) for w in ws)
     row("MLP 66×66, fixed 10 epochs",mlp.predict_proba(VV)[:,1],
         "iteration_limit" if nonconverged else "completed",
-        "Claude-suggested capacity; fixed 10 epochs, no tuning; nonconvergence reported when present")
+        "Capacity suggested in AI-assisted critique; fixed 10 epochs, no tuning; nonconvergence reported when present")
     pd.DataFrame(rows).to_csv(tables/"development_challengers.csv",index=False)
 
 def run(root,source=None):

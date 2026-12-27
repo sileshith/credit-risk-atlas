@@ -345,7 +345,7 @@ def build(root):
     md("""
     ### 7.5 Benchmark-inspired extension
 
-    A second review of Bachmann's Kaggle v68 and a separate Claude-assisted critique motivated these additions. Neither the author's older dataset nor Claude's independent 31,980-loan validation cohort is the Atlas holdout. We independently implemented the following analyses, using Atlas data and aggregate output files. The original split, feature protocols, model lock and decision thresholds remain unchanged.
+    A second review of Bachmann's Kaggle v68 and a separate AI-assisted critique motivated these additions. Neither the author's older dataset nor the independent 31,980-loan validation cohort reported in that critique is the Atlas holdout. We independently implemented the following analyses, using Atlas data and aggregate output files. The original split, feature protocols, model lock and decision thresholds remain unchanged.
 
     **Label diagnostic.** This comparison covers all source 36-month loans by vintage. The benchmark-inspired composite counts delinquency and charge-off as bad while its denominator includes unresolved loans. This is illustrative, not an exact recreation of the benchmark and not an estimate of future risk.
     """)
@@ -369,7 +369,7 @@ def build(root):
     figure("23_income_monitoring")
     table("income_monitoring_holdout",["model","income_band","n","events","prevalence","mean_predicted","flagged_share","recall","fpr"])
     md("""
-    **Development-only experiments.** The models below fit 111,877 train and tune loans and score the already-used January–June 2014 policy window (71,955 loans). Their raw predictions are neither calibrated nor used to select a new champion. The 66×66 MLP is Claude's suggested comparison, not an exact reconstruction of Kaggle v68 (which describes a different network). It reached its fixed 10-epoch iteration limit. Monotonic constraints represent domain-informed hypotheses, not universal causal effects. Continuous income is retained in the original predictive pipeline. The FICO-range-only rule is an existing Atlas benchmark, not a proprietary FICO model.
+    **Development-only experiments.** The models below fit 111,877 train and tune loans and score the already-used January–June 2014 policy window (71,955 loans). Their raw predictions are neither calibrated nor used to select a new champion. The 66×66 MLP is an exploratory comparison suggested by the AI-assisted critique, not an exact reconstruction of Kaggle v68 (which describes a different network). It reached its fixed 10-epoch iteration limit. Monotonic constraints represent domain-informed hypotheses, not universal causal effects. Continuous income is retained in the original predictive pipeline. The FICO-range-only rule is an existing Atlas benchmark, not a proprietary FICO model.
     """)
     figure("22_development_challengers")
     table("development_challengers",["model","n","ap","roc_auc","gini","ks","brier","accuracy","status"])

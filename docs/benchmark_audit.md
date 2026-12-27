@@ -9,7 +9,7 @@ Atlas adopts the analytical questions and develops independent chart code. Its f
 
 ## v1.1 extension
 
-The reviewed v68 page reports logistic accuracy 0.9239953571187091, against a majority-class proportion near 0.9240133. Its neural network differs from the 66×66 proposal in Claude's course-copy review. The latter is treated as a new exploratory MLP, not an exact reimplementation. Claude's 31,980-loan results are not Atlas results.
+The reviewed v68 page reports logistic accuracy 0.9239953571187091, against a majority-class proportion near 0.9240133. Its neural network differs from the 66×66 proposal in the AI-assisted review of the course copy. The latter is treated as a new exploratory MLP, not an exact reimplementation. The 31,980-loan results reported in the AI-assisted critique are not Atlas results.
 
 Atlas added a 36-month vintage label diagnostic, income × purpose with Wilson intervals and suppression, grade and originated-principal distributions, five-region development monitoring, income-group holdout calibration/screening summaries, cutoff-level confusion metrics, diagnostic calibration intercept/slope, ECE and Brier skill. The FICO-range midpoint rule was already a Protocol B comparator. A separate random-versus-temporal diagnostic remains development-only. Geography is never a model feature.
 

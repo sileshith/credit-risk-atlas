@@ -39,8 +39,8 @@
     },
     {
       "path": "docs/benchmark_audit.md",
-      "bytes": 3079,
-      "sha256": "dfad763ddb7bf1896f4b732fe6d4c61dcc0dd7b0dd7a58f004aecc66cf0e00f2"
+      "bytes": 3125,
+      "sha256": "b240b49006f916457f288d20cb81f32821bb11367417f067d415e07df8ec22f3"
     },
     {
       "path": "docs/data_provenance.md",
@@ -79,8 +79,8 @@
     },
     {
       "path": "notebooks/00_creditrisk_atlas_research.ipynb",
-      "bytes": 4290491,
-      "sha256": "6f379d190ed0176149237d0c9e279e30bfb86bcc0f59ec0c52f325b2a58a0c5a"
+      "bytes": 4290542,
+      "sha256": "26ee38c690624f497d0760b36890a7e93ae19b49a087c06494e309bb9b6dcbf1"
     },
     {
       "path": "pyproject.toml",
@@ -89,8 +89,8 @@
     },
     {
       "path": "reports/public/CreditRisk_Atlas_Research_Report.html",
-      "bytes": 4531658,
-      "sha256": "5526a37b2221d775ff27a24343c950d68cd826465575d6b00b21722da71a188f"
+      "bytes": 4531709,
+      "sha256": "2fb399fea36041f6e2129e09b01c1788c45e3ca1e313d3c48cacaae8479e6b01"
     },
     {
       "path": "reports/public/figures/01_cohort_and_split.png",
@@ -209,8 +209,8 @@
     },
     {
       "path": "reports/public/presentation/CreditRisk_Atlas_Walkthrough.pptx",
-      "bytes": 1615036,
-      "sha256": "ce7342ba08ecd0ecb6fc45c2b3444b32e6f11f1d0baa8129befa8d80e893c063"
+      "bytes": 1615059,
+      "sha256": "2104168836cd3cbf17f186cedcf887369b8b77dcce45a090bdc3f1a38642e38d"
     },
     {
       "path": "reports/public/presentation/validation_summary.json",
@@ -289,8 +289,8 @@
     },
     {
       "path": "reports/public/tables/development_challengers.csv",
-      "bytes": 2160,
-      "sha256": "bc78db05daeb7de404df496ecd81d41953256bc374141a50e457c4b9567353b1"
+      "bytes": 2177,
+      "sha256": "c897ca482caccb6f4dcbb1a1f7f61602d784ccdee2d43e81fa3800e67b16edb5"
     },
     {
       "path": "reports/public/tables/development_distribution_quantiles.csv",
@@ -534,13 +534,13 @@
     },
     {
       "path": "scripts/build_notebook.py",
-      "bytes": 52725,
-      "sha256": "b4e821a192895843dea5db80597ef6d7b304853f15ab8e4ac0d43164c4251bb7"
+      "bytes": 52776,
+      "sha256": "57aabf286da8de503e341dc3a1d7493db5568d54eececb9879a95d2b6e43599d"
     },
     {
       "path": "scripts/build_walkthrough.mjs",
-      "bytes": 24685,
-      "sha256": "789d2e6507e3a3fec888b16017259d04cb8ff55588032ed78c8ea729965babe8"
+      "bytes": 24733,
+      "sha256": "b70bf36ce0cc9178272d144c915a1df275719ce445569ac26bd488cac19dbc1b"
     },
     {
       "path": "scripts/compare_reproduction.py",
@@ -599,8 +599,8 @@
     },
     {
       "path": "src/creditrisk/extensions.py",
-      "bytes": 13629,
-      "sha256": "ca490ae9ef2b381a9d0295f99d75f7052a92b2acce7b8b64657c1dedcedcf882"
+      "bytes": 13664,
+      "sha256": "8f0447fac1433063d68df27c8ffd6c16272413dc03fbca123cece581a94b9329"
     },
     {
       "path": "src/creditrisk/features.py",
