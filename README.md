@@ -57,7 +57,7 @@ Same holdout for all models. AP is average precision, ROC-AUC is discrimination,
 
 ## Benchmark-inspired extension
 
-The second review of Kaggle v68 and Claude's follow-up added eight original charts and ten aggregate diagnostic outputs without changing the original model lock. At the locked holdout's fixed 0.5 cutoff, the all-good baseline achieves 85.30% accuracy with zero charge-off recall. Frozen review thresholds provide a much more informative comparison.
+A later review of a public Kaggle notebook and an AI-assisted critique added eight original charts and ten aggregate diagnostic outputs without changing the original model lock. At the locked holdout's fixed 0.5 cutoff, the all-good baseline achieves 85.30% accuracy with zero charge-off recall. Frozen review thresholds provide a much more informative comparison.
 
 ![Income and purpose, development-only](reports/public/figures/17_income_purpose.png)
 
@@ -74,7 +74,7 @@ The second review of Kaggle v68 and Claude's follow-up added eight original char
 | Logistic, income bands | .1931 | .6239 | .2478 |
 | MLP 66×66, 10 epochs | .2009 | .6355 | .2710 |
 
-The MLP reached its fixed iteration limit. Monotonic boosting has nearly identical AP to its matched unconstrained comparator. Banded income loses AP relative to continuous income. These post-hoc results neither select a new champion nor establish independent out-of-time superiority. Claude's separately reported cohort is not Atlas evidence. [Exact challenger results](reports/public/tables/development_challengers.csv).
+The MLP reached its fixed iteration limit. Monotonic boosting has nearly identical AP to its matched unconstrained comparator. Banded income loses AP relative to continuous income. These post-hoc results neither select a new champion nor establish independent out-of-time superiority. [Exact challenger results](reports/public/tables/development_challengers.csv).
 
 ![Development-only comparisons](reports/public/figures/22_development_challengers.png)
 

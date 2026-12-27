@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10353,
-      "sha256": "abea2f01a4df271bfa8a4d313ff1ecc760b47344c8628297c4b0f48f0e114b35"
+      "bytes": 10310,
+      "sha256": "3b7b9e2f47735c466bcd945407bd0d8c7a1c353df709fcb1fd380dc2fc16d383"
     },
     {
       "path": "configs/feature_registry.csv",
