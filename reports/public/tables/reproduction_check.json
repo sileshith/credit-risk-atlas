@@ -1,0 +1,38 @@
+{
+  "scope": "Independent directory, same pinned interpreter/environment and staged Parquet; cohort, training and locked evaluation rerun; raw gzip conversion and new environment not repeated in this check.",
+  "staging_hash": "b0cd2d0bb2f6acb04ec8b22ea3417abc1bb46722a92488c6b1cc5cce7502378e",
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-12,
+  "passes": [
+    {
+      "table": "holdout_metrics.csv",
+      "rows": 10,
+      "maximum_absolute_difference": 0.0,
+      "equivalent": true
+    },
+    {
+      "table": "holdout_frozen_screen.csv",
+      "rows": 10,
+      "maximum_absolute_difference": 8.326672684688674e-17,
+      "equivalent": true
+    },
+    {
+      "table": "paired_bootstrap.csv",
+      "rows": 2,
+      "maximum_absolute_difference": 0.0,
+      "equivalent": true
+    },
+    {
+      "table": "age_margin_sensitivity.csv",
+      "rows": 10,
+      "maximum_absolute_difference": 0.0,
+      "equivalent": true
+    },
+    {
+      "table": "holdout_rank_capture.csv",
+      "rows": 30,
+      "maximum_absolute_difference": 0.0,
+      "equivalent": true
+    }
+  ]
+}

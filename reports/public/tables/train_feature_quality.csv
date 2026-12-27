@@ -1,0 +1,15 @@
+feature,missing_fraction,distinct_values
+log_income,0.0,10520
+dti,0.0,3499
+emp_years,0.0391590764857835,11
+credit_age_months,0.0,582
+delinq_2yrs,0.0,18
+inq_last_6mths,0.0,9
+open_acc,0.0,49
+pub_rec,0.0,10
+log_revol_bal,0.0,35537
+revol_util,0.0008938387693627823,1105
+total_acc,0.0,83
+open_to_total_ratio,0.0,858
+home_ownership,0.0,5
+purpose,0.0,14

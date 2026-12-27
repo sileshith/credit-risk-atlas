@@ -1,0 +1,21 @@
+data/raw/
+data/processed/
+artifacts/private/
+*.parquet
+*.csv.gz
+*.crdownload
+*.partial
+.env
+.venv/
+__pycache__/
+.DS_Store
+# Preliminary audit may contain small aggregate cells or local runtime details.
+reports/audit/
+reports/private/
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+.pytest_cache/
+build/
+dist/
+*.egg-info/

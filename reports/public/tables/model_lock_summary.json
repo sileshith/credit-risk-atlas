@@ -1,0 +1,119 @@
+{
+  "protocol_sha256": "d9faf0cfdaa9748ebd2d657fa9a1b8a4ded08bfacad1276fcb7b5327e34feb4a",
+  "split_manifest_sha256": "ece49fe4c43e8b51ab910af30f6f37706722bfe2a0ce0a473593c65aa6ecb93f",
+  "models": [
+    {
+      "model": "A_constant",
+      "protocol": "A",
+      "kind": "constant",
+      "parameters": {},
+      "calibration_method": "raw",
+      "threshold": 0.12578099162473072,
+      "policy_flag_share": 1.0
+    },
+    {
+      "model": "A_dti_rule",
+      "protocol": "A",
+      "kind": "dti_rule",
+      "parameters": {
+        "C": 1.0
+      },
+      "calibration_method": "raw",
+      "threshold": 0.16111371802264923,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "A_logistic",
+      "protocol": "A",
+      "kind": "logistic",
+      "parameters": {
+        "C": 0.1
+      },
+      "calibration_method": "isotonic",
+      "threshold": 0.1893886156008433,
+      "policy_flag_share": 0.14570217497046764
+    },
+    {
+      "model": "A_scorecard",
+      "protocol": "A",
+      "kind": "scorecard",
+      "parameters": {
+        "C": 1.0
+      },
+      "calibration_method": "raw",
+      "threshold": 0.19239046501404175,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "A_forest",
+      "protocol": "A",
+      "kind": "forest",
+      "parameters": {},
+      "calibration_method": "sigmoid",
+      "threshold": 0.19497549985452817,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "A_boosting",
+      "protocol": "A",
+      "kind": "boosting",
+      "parameters": {
+        "num_leaves": 15,
+        "min_child_samples": 100
+      },
+      "calibration_method": "raw",
+      "threshold": 0.1977698108224597,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "B_fico_rule",
+      "protocol": "B",
+      "kind": "fico_rule",
+      "parameters": {
+        "C": 1.0
+      },
+      "calibration_method": "raw",
+      "threshold": 0.1918372155207225,
+      "policy_flag_share": 0.10624695990549649
+    },
+    {
+      "model": "B_logistic",
+      "protocol": "B",
+      "kind": "logistic",
+      "parameters": {
+        "C": 0.1
+      },
+      "calibration_method": "raw",
+      "threshold": 0.2264505882766878,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "B_scorecard",
+      "protocol": "B",
+      "kind": "scorecard",
+      "parameters": {
+        "C": 1.0
+      },
+      "calibration_method": "raw",
+      "threshold": 0.2207109816454978,
+      "policy_flag_share": 0.10000694878743659
+    },
+    {
+      "model": "B_boosting",
+      "protocol": "B",
+      "kind": "boosting",
+      "parameters": {
+        "num_leaves": 15,
+        "min_child_samples": 100
+      },
+      "calibration_method": "raw",
+      "threshold": 0.2233808587021999,
+      "policy_flag_share": 0.10000694878743659
+    }
+  ],
+  "training_n": 111877,
+  "events": 14072,
+  "fit_seconds": 39.66,
+  "selection": "Mean AP across 2012 inner and 2013H1 tune for candidates; fixed default for singleton models; refit train+tune; select posthoc calibration on policy Brier.",
+  "test_access": "No holdout partition opened by train()."
+}

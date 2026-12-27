@@ -1,0 +1,7 @@
+{
+  "offset": 543.1592991059966,
+  "base_points": 600,
+  "base_odds": 50,
+  "PDO": 20,
+  "note": "Raw additive logistic score only; post-calibration probability-to-points need not be additive."
+}

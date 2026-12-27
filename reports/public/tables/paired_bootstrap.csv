@@ -1,0 +1,3 @@
+model_a,model_b,ap_difference,ci_95_lower,ci_95_upper,valid_replicates,month_blocks,seed,method
+A_boosting,A_scorecard,0.005712276393574023,0.0037878342804934595,0.007123709943528936,100,12,42,paired issue-month percentile bootstrap; few blocks
+B_boosting,A_boosting,0.029770626565004676,0.027766951654498967,0.03328996259813525,100,12,42,paired issue-month percentile bootstrap; few blocks

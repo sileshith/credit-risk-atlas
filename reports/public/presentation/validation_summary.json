@@ -1,0 +1,16 @@
+{
+  "slide_count": 22,
+  "speaker_notes_slide_count": 22,
+  "native_chart_count": 2,
+  "chart_owner_slides": [
+    12,
+    17
+  ],
+  "package_integrity_passed": true,
+  "layout_passed": true,
+  "first_party_import_passed": true,
+  "visual_full_size_review": "completed on all rendered slides",
+  "native_powerpoint_open_test": false,
+  "sha256": "ce7342ba08ecd0ecb6fc45c2b3444b32e6f11f1d0baa8129befa8d80e893c063",
+  "byte_count": 1615036
+}

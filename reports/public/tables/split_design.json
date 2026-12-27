@@ -1,0 +1,46 @@
+{
+  "protocol_version": "1.0.0",
+  "protocol_sha256": "d9faf0cfdaa9748ebd2d657fa9a1b8a4ded08bfacad1276fcb7b5327e34feb4a",
+  "staging_sha256": "b0cd2d0bb2f6acb04ec8b22ea3417abc1bb46722a92488c6b1cc5cce7502378e",
+  "source_rows": 2260668,
+  "eligible_before_status_filter": 455791,
+  "resolved_rows": 454535,
+  "excluded_status_or_legacy": 1256,
+  "excluded_outside_term_or_age": 1804877,
+  "warning": "Older-vintage age proxy only. No verified observation cutoff or historical event availability. Test outcomes withheld from pre-lock manifest.",
+  "splits": {
+    "train": {
+      "rows": 70753,
+      "first_issue_month": "2009-01",
+      "last_issue_month": "2012-12",
+      "events": 8838,
+      "prevalence": 0.1249134312325979
+    },
+    "tune": {
+      "rows": 41124,
+      "first_issue_month": "2013-01",
+      "last_issue_month": "2013-06",
+      "events": 5234,
+      "prevalence": 0.12727361151638947
+    },
+    "calibration": {
+      "rows": 59298,
+      "first_issue_month": "2013-07",
+      "last_issue_month": "2013-12",
+      "events": 7144,
+      "prevalence": 0.12047623865897669
+    },
+    "policy": {
+      "rows": 71955,
+      "first_issue_month": "2014-01",
+      "last_issue_month": "2014-06",
+      "events": 9515,
+      "prevalence": 0.13223542491835175
+    },
+    "holdout": {
+      "rows": 211405,
+      "first_issue_month": "2014-07",
+      "last_issue_month": "2015-06"
+    }
+  }
+}

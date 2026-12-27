@@ -1,0 +1,651 @@
+{
+  "version": "1.1.0",
+  "scope": "sanitized aggregate research artifact",
+  "files": [
+    {
+      "path": ".github/workflows/synthetic-tests.yml",
+      "bytes": 509,
+      "sha256": "d98ce8ad31cc6babfcf1d1184c5e7b073210434c3136cd598d2104b19c859942"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 309,
+      "sha256": "7cd07ca98a61a0e9ecee3a663f5a70cae95c3a3798950e0eb2f295df23f82765"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 450,
+      "sha256": "17d3b9ba79aef97094f49ba2689a95e377b0276385a47070bfe16cb2f5332425"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 1432,
+      "sha256": "085cd53b263639b73a1481e7ecf804e3b7aac376f2b7f13a36e012ee7db79f34"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10353,
+      "sha256": "abea2f01a4df271bfa8a4d313ff1ecc760b47344c8628297c4b0f48f0e114b35"
+    },
+    {
+      "path": "configs/feature_registry.csv",
+      "bytes": 56259,
+      "sha256": "faa8ee7c19f08b81e29cfcfa5f9de9bf77c0ba810e71257ef53263f793d15bda"
+    },
+    {
+      "path": "configs/research_protocol.json",
+      "bytes": 1759,
+      "sha256": "d9faf0cfdaa9748ebd2d657fa9a1b8a4ded08bfacad1276fcb7b5327e34feb4a"
+    },
+    {
+      "path": "docs/benchmark_audit.md",
+      "bytes": 3079,
+      "sha256": "dfad763ddb7bf1896f4b732fe6d4c61dcc0dd7b0dd7a58f004aecc66cf0e00f2"
+    },
+    {
+      "path": "docs/data_provenance.md",
+      "bytes": 2066,
+      "sha256": "e5c823877b6b4d70d0489b11bf2efee0236bba43feeb843434d7dbaf5fb2ebb7"
+    },
+    {
+      "path": "docs/master_implementation_brief.md",
+      "bytes": 40750,
+      "sha256": "0858f07ca4318ed012b75fe99aa86f7956b727bcc0a93f7ef6a397f281243376"
+    },
+    {
+      "path": "docs/model_card.md",
+      "bytes": 2601,
+      "sha256": "b3eb2a0ada1c7f4d11b18063935ece01d3858813fbf49243ade49e4cc2a485ef"
+    },
+    {
+      "path": "docs/release_checklist.md",
+      "bytes": 2028,
+      "sha256": "a9083b5dbcf27e241636a3612b63b06b461fee864b6a9f2feada4f0ea6cdb2bd"
+    },
+    {
+      "path": "docs/reporting_decisions.md",
+      "bytes": 1544,
+      "sha256": "df42d7fa10156df91969080a8f7f9962b6b0cfd1233601e6bc4c4583e597fbbf"
+    },
+    {
+      "path": "docs/reproducibility.md",
+      "bytes": 2225,
+      "sha256": "375da71107309ff4d18565ff1f9f94a917e54b0ee6c05b11c4937826bf165051"
+    },
+    {
+      "path": "docs/validation_report.md",
+      "bytes": 4498,
+      "sha256": "4e08d6a585732c124a16c810b5931f77242159d7ad457940b5cf6cbcb499210c"
+    },
+    {
+      "path": "notebooks/00_creditrisk_atlas_research.ipynb",
+      "bytes": 4290491,
+      "sha256": "6f379d190ed0176149237d0c9e279e30bfb86bcc0f59ec0c52f325b2a58a0c5a"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 656,
+      "sha256": "8be72d23ef8d9a6c6b877eee6ba4768919c04e8da6ec71f86f4cce0083c90bfe"
+    },
+    {
+      "path": "reports/public/CreditRisk_Atlas_Research_Report.html",
+      "bytes": 4531658,
+      "sha256": "5526a37b2221d775ff27a24343c950d68cd826465575d6b00b21722da71a188f"
+    },
+    {
+      "path": "reports/public/figures/01_cohort_and_split.png",
+      "bytes": 94907,
+      "sha256": "bf20d2c40350ce3f9188ab54dbbf63159bdf9e5ef284a02ce821b5e177c23f84"
+    },
+    {
+      "path": "reports/public/figures/02_origination_and_censoring.png",
+      "bytes": 152047,
+      "sha256": "5e5c6cb849b53f9a1581c7dd519feb3a2dc63bb20a8e88acf417a12da525b268"
+    },
+    {
+      "path": "reports/public/figures/03_loan_amounts.png",
+      "bytes": 121744,
+      "sha256": "8ab40a500a1ee5c941b59f0c781cfb9ca267c06b4f27798aed789b590d43aee5"
+    },
+    {
+      "path": "reports/public/figures/04_purpose_and_pricing.png",
+      "bytes": 179425,
+      "sha256": "32bfd530310cf1047c88068e9cd569a00144b0aabfb7bff549f76ead8e23657a"
+    },
+    {
+      "path": "reports/public/figures/05_credit_risk_drivers.png",
+      "bytes": 260450,
+      "sha256": "97d47d4f3526115aad3819c67c3aaefe150782bc32b45d0efe81bb82f6e24ac5"
+    },
+    {
+      "path": "reports/public/figures/06_grade_and_bureau_score.png",
+      "bytes": 150068,
+      "sha256": "a41a0337e9d195ef38d8bb89abff9ab9fb75a5da963c0421635b751bffd9704d"
+    },
+    {
+      "path": "reports/public/figures/07_missingness_and_associations.png",
+      "bytes": 174659,
+      "sha256": "08b7bc256ba21af3175bd65f4248daa6d5450b130aca4b7b5302cc8845f7127b"
+    },
+    {
+      "path": "reports/public/figures/08_model_comparison.png",
+      "bytes": 110692,
+      "sha256": "a079cbc4f87caebe0c37ee4dd3bca1d3a6551265da9ac71df61c934314007d8f"
+    },
+    {
+      "path": "reports/public/figures/09_pr_and_roc.png",
+      "bytes": 189551,
+      "sha256": "01296d17b4ff643723d3e7251f53ce205a6ef4ce329e5cebd1fd89406e452ad5"
+    },
+    {
+      "path": "reports/public/figures/10_calibration_and_deciles.png",
+      "bytes": 193201,
+      "sha256": "5cfe89ad3f1275ca2013e4b3626d895012112aeb1e340814b592019c6d697a30"
+    },
+    {
+      "path": "reports/public/figures/11_screening_tradeoffs.png",
+      "bytes": 200899,
+      "sha256": "6b9dd58772a1d19ee2ce087c39cec72921afaf78d1cf551519d226394299a06a"
+    },
+    {
+      "path": "reports/public/figures/12_explainability.png",
+      "bytes": 117098,
+      "sha256": "36e97855e4e7c5287a527e72a77fc077bc349a5b1679b16008104abd86b372f8"
+    },
+    {
+      "path": "reports/public/figures/13_drift_and_stability.png",
+      "bytes": 187833,
+      "sha256": "041999daa1e5d3ac19f27c3ce6438179a6f9845b43d3a7bd947be35ed59d00e5"
+    },
+    {
+      "path": "reports/public/figures/14_uncertainty.png",
+      "bytes": 59328,
+      "sha256": "13df4298ab323857a814548604ce197351b0172a65e05f511dabb5df857a5e14"
+    },
+    {
+      "path": "reports/public/figures/15_scenario_exposure.png",
+      "bytes": 124740,
+      "sha256": "8dd5b83266e062185e4b5d3e6fb4cf660e914b42649ad52373a7218e8755f3e2"
+    },
+    {
+      "path": "reports/public/figures/16_label_and_vintage.png",
+      "bytes": 111963,
+      "sha256": "15a12b63b3949318c14c262a91a93fb9c7922c6c86c2a9676599a954cfb60c12"
+    },
+    {
+      "path": "reports/public/figures/17_income_purpose.png",
+      "bytes": 144622,
+      "sha256": "bb60407516a6ea894477a690a949ec0a0a1fce458e059fdfcf0bc99c555415cd"
+    },
+    {
+      "path": "reports/public/figures/18_grade_exposure.png",
+      "bytes": 98539,
+      "sha256": "169ad8d7fcabeb9475331ad191d5b8d769178ccb6fc7e2336a5a4810151972a8"
+    },
+    {
+      "path": "reports/public/figures/19_region_monitoring.png",
+      "bytes": 63774,
+      "sha256": "330cb0ea64036e65b545fbfc9db8b8ef5c3678663f5f1fd379834d0e43b65448"
+    },
+    {
+      "path": "reports/public/figures/20_confusion_matrices.png",
+      "bytes": 97977,
+      "sha256": "3c1dcb454686b27a8b10402c406b3242fbf8bd1788279347a3cd5d24e7428de2"
+    },
+    {
+      "path": "reports/public/figures/21_calibration_diagnostics.png",
+      "bytes": 69365,
+      "sha256": "195ebe62d4efe229a42fb9bb40e9a07ecd7730da0136231f82f96faeb6986629"
+    },
+    {
+      "path": "reports/public/figures/22_development_challengers.png",
+      "bytes": 88775,
+      "sha256": "dfa03c78d22261e17b3fa53f50f52ced421e58195bd7bf4553a16a18c53b9443"
+    },
+    {
+      "path": "reports/public/figures/23_income_monitoring.png",
+      "bytes": 61475,
+      "sha256": "f65a9a48a69b249783b82f43df14124d83eba1d7b744c89d54996c1bc70898e2"
+    },
+    {
+      "path": "reports/public/presentation/CreditRisk_Atlas_Walkthrough.pptx",
+      "bytes": 1615036,
+      "sha256": "ce7342ba08ecd0ecb6fc45c2b3444b32e6f11f1d0baa8129befa8d80e893c063"
+    },
+    {
+      "path": "reports/public/presentation/validation_summary.json",
+      "bytes": 440,
+      "sha256": "f773947209364641b505edac7bc0908f54614e3dbc49c495d35df5548c39f4b8"
+    },
+    {
+      "path": "reports/public/tables/A_boosting_permutation.csv",
+      "bytes": 801,
+      "sha256": "7b18612be6411fd46ba4106ace2b39ced2b1f1a1893e1e2e57cc5ea6c7084e80"
+    },
+    {
+      "path": "reports/public/tables/A_logistic_coefficients.csv",
+      "bytes": 2074,
+      "sha256": "21addf583aafc52d81a697c3bbd32d3984ef4133c71cc884ba1f8fc90a254703"
+    },
+    {
+      "path": "reports/public/tables/A_scorecard_information_value.csv",
+      "bytes": 449,
+      "sha256": "481037b4549f161c7335839e066ac36c560b522afa37eb4a326db98aa7e9ecb9"
+    },
+    {
+      "path": "reports/public/tables/A_scorecard_points_offset.json",
+      "bytes": 196,
+      "sha256": "6aeec1119c02f4e82ecfc6a65c41a2153d3119c39f3870c327f265da86241b40"
+    },
+    {
+      "path": "reports/public/tables/A_scorecard_supported_bins.csv",
+      "bytes": 7981,
+      "sha256": "e50c9a8834e38d0ad5639cb5e40f60bf7f18b1b448c3cb000b9db48f2d835836"
+    },
+    {
+      "path": "reports/public/tables/B_boosting_permutation.csv",
+      "bytes": 1224,
+      "sha256": "7719a2bcb48bc9ee70fd600b18e9ff4f0b2708f99e4655ffc8f2325ba9ce7b35"
+    },
+    {
+      "path": "reports/public/tables/B_logistic_coefficients.csv",
+      "bytes": 2997,
+      "sha256": "469cb3333c8211e9ca42e99d7c78dec92b54354f4be7173de5a7a88e94a804f6"
+    },
+    {
+      "path": "reports/public/tables/B_scorecard_information_value.csv",
+      "bytes": 701,
+      "sha256": "1d026aa35893eb7ade4c3165ca322eab5260254ad69bef3ea0aad4d2103a83d9"
+    },
+    {
+      "path": "reports/public/tables/B_scorecard_points_offset.json",
+      "bytes": 196,
+      "sha256": "41706fb0cedc0b1897b970a6b272ac7e1e014f0b19932698b6e5ce5e8e237946"
+    },
+    {
+      "path": "reports/public/tables/B_scorecard_supported_bins.csv",
+      "bytes": 12170,
+      "sha256": "790b1aad2cc1cd890fe8e3edb66524c050c71bde350caf2b4d9348276cf31f98"
+    },
+    {
+      "path": "reports/public/tables/age_margin_sensitivity.csv",
+      "bytes": 2529,
+      "sha256": "34a69ed301ec9ffeef1d582cec951be0d5bace95b5c552534dcea59371276a71"
+    },
+    {
+      "path": "reports/public/tables/amount_histogram.csv",
+      "bytes": 839,
+      "sha256": "e587dc1a2610d43551ccf3231456597159b141b01cdd508531b135af3e4e9671"
+    },
+    {
+      "path": "reports/public/tables/calibration_diagnostics.csv",
+      "bytes": 994,
+      "sha256": "1bbbf9dff320293f4b4815cec0b9c171fff872892d698c1d782569dc87a73279"
+    },
+    {
+      "path": "reports/public/tables/calibration_selection.csv",
+      "bytes": 1252,
+      "sha256": "c7679f8b080376aa47def78bd5e6427c7901ecedc2dc08769226a653d27efdac"
+    },
+    {
+      "path": "reports/public/tables/development_challengers.csv",
+      "bytes": 2160,
+      "sha256": "bc78db05daeb7de404df496ecd81d41953256bc374141a50e457c4b9567353b1"
+    },
+    {
+      "path": "reports/public/tables/development_distribution_quantiles.csv",
+      "bytes": 1521,
+      "sha256": "30c51367ee67754fafeeb2704dbea4fcc1bdb9268215ec22a273fad367cbdfff"
+    },
+    {
+      "path": "reports/public/tables/development_sensitivity.csv",
+      "bytes": 1187,
+      "sha256": "f8dd94c87edd31437389c2ce7c91d6fd335758dc02502dbb2796a3d39397278d"
+    },
+    {
+      "path": "reports/public/tables/eligible_status_summary.csv",
+      "bytes": 62,
+      "sha256": "c6251be8b799cbd106f810a6e0de6e9bf97979cc00e6ba257db320679575ec67"
+    },
+    {
+      "path": "reports/public/tables/evaluation_summary.json",
+      "bytes": 7164,
+      "sha256": "0ff236b5b390accb830bb60819fecea00a6ec6b1ecd41246fb58248a2e7d1d79"
+    },
+    {
+      "path": "reports/public/tables/extended_threshold_metrics.csv",
+      "bytes": 5259,
+      "sha256": "207c70fb9d4028eac17173c656eba762dc0e4c300783bd2e4c2692ebf6536743"
+    },
+    {
+      "path": "reports/public/tables/extension_validation.json",
+      "bytes": 415,
+      "sha256": "879afe6660b07a14cf8dab460b964c190a3a369a5da570338b953c9ed10d4d4d"
+    },
+    {
+      "path": "reports/public/tables/feature_drift.csv",
+      "bytes": 673,
+      "sha256": "3af57aeb376e26eed989a839a5895e832e48d5e15614ba07702f0e0c614b4b68"
+    },
+    {
+      "path": "reports/public/tables/full_reproduction_check.json",
+      "bytes": 3035,
+      "sha256": "c4728c86bb6c18a7f78713542f6aa131706ad64c2295ef33392891835cc91b0d"
+    },
+    {
+      "path": "reports/public/tables/grade_risk_exposure.csv",
+      "bytes": 944,
+      "sha256": "707ec8cb56a4eac45185c8207724596b2d97330f07a61e1fbb6388286fc5b33b"
+    },
+    {
+      "path": "reports/public/tables/holdout_calibration.csv",
+      "bytes": 2427,
+      "sha256": "af9f0822e44853890e4a424409e3485c67fc608a1b6e9977d3f6c5701963c6ae"
+    },
+    {
+      "path": "reports/public/tables/holdout_curves.csv",
+      "bytes": 205541,
+      "sha256": "0f75ba22b2f06b6e73111396ea595e294ffb2cf0778082bec7c8577bd462cbb5"
+    },
+    {
+      "path": "reports/public/tables/holdout_frozen_screen.csv",
+      "bytes": 2552,
+      "sha256": "dd2d0b8aeacfd2bb70da913aa35da3ce882e28b943bec84a951e983a3323a6ec"
+    },
+    {
+      "path": "reports/public/tables/holdout_metrics.csv",
+      "bytes": 2856,
+      "sha256": "d2c1cd9aa01bbdcdfb9608d20ff93e7a853836ec16bd901cb1eb8af4a8a1052b"
+    },
+    {
+      "path": "reports/public/tables/holdout_rank_capture.csv",
+      "bytes": 2432,
+      "sha256": "f330a189ec3ac8b16031f9a0dbd07e3f91dab64079fefff69a26eec53258f58d"
+    },
+    {
+      "path": "reports/public/tables/income_monitoring_holdout.csv",
+      "bytes": 2569,
+      "sha256": "ace85c6bfce41effa7135e9468db0cc7d97c701e8e06b2194ad6072b48832c9a"
+    },
+    {
+      "path": "reports/public/tables/income_purpose_risk.csv",
+      "bytes": 3222,
+      "sha256": "bd2df01e88123f18652534c9f2695d26caa89f6eb31d48f1f2d3523cd1eded9d"
+    },
+    {
+      "path": "reports/public/tables/missingness_by_year.csv",
+      "bytes": 653,
+      "sha256": "5d0a39ecb251a30773baea8f4f03ba3ed0469ac8afc41f7fe5d27acc1160a8f7"
+    },
+    {
+      "path": "reports/public/tables/model_lock_summary.json",
+      "bytes": 3141,
+      "sha256": "8350cd06ba9131f01db0ec6cf8b920d973859c5fa9cacd67461f1c96c1215590"
+    },
+    {
+      "path": "reports/public/tables/monotonic_constraint_spec.json",
+      "bytes": 408,
+      "sha256": "29a7bbf8675195fd7a74fb828cf456d0735de0700e50dab7c2302e29d4c6030d"
+    },
+    {
+      "path": "reports/public/tables/monthly_performance.csv",
+      "bytes": 24117,
+      "sha256": "667918e57c926de6d51e0c070868254c70833cd6295d71901933a0e33543f8f6"
+    },
+    {
+      "path": "reports/public/tables/negative_control.json",
+      "bytes": 107,
+      "sha256": "296f112910be9d5fd573c58e884218d793ac58927cb5a2c944182488436c857a"
+    },
+    {
+      "path": "reports/public/tables/paired_bootstrap.csv",
+      "bytes": 391,
+      "sha256": "e078183122665f2aa74a237c4dbd86c013a8644d2918359cb01b5892a9ad2059"
+    },
+    {
+      "path": "reports/public/tables/policy_validation.csv",
+      "bytes": 2632,
+      "sha256": "3d87a678f93189f76e8cd9967647875416d6a1fb662df4eafee7e47a1d927a39"
+    },
+    {
+      "path": "reports/public/tables/purpose_pricing.csv",
+      "bytes": 1265,
+      "sha256": "ede051e80d4c85d4926123ab2e77ba801d4a2d69180cbd256b79395efbb6ac71"
+    },
+    {
+      "path": "reports/public/tables/raw_reproduction_check.json",
+      "bytes": 2579,
+      "sha256": "36145dfdd113d3a611294d12cd014145909d23d916af5a1452c9a832cab0d25f"
+    },
+    {
+      "path": "reports/public/tables/region_monitoring.csv",
+      "bytes": 520,
+      "sha256": "5037328ba7b40b196488c63f7654d125b90ab8c75d782726b3fde8ce9c86917c"
+    },
+    {
+      "path": "reports/public/tables/reproduction_check.json",
+      "bytes": 1092,
+      "sha256": "50d3a8614dfb3203b525a266547ead8734be3d7a4f0dee812df92a1703d7ceb0"
+    },
+    {
+      "path": "reports/public/tables/risk_by_dti_band.csv",
+      "bytes": 391,
+      "sha256": "332a3d95c48a94f07b6f7df3d82005182289c6090125f0e5bbd1bede69a972e8"
+    },
+    {
+      "path": "reports/public/tables/risk_by_emp_years.csv",
+      "bytes": 938,
+      "sha256": "50eb30a607c5037628900b366b1d9a5d9a6b440faee01d4a514fd3c06cecedf5"
+    },
+    {
+      "path": "reports/public/tables/risk_by_fico_band.csv",
+      "bytes": 631,
+      "sha256": "e08ff9e904c1cabc760f5908897b35395e7568d15c1acd87c8fa6899120b4680"
+    },
+    {
+      "path": "reports/public/tables/risk_by_grade.csv",
+      "bytes": 547,
+      "sha256": "4ca36929d0bd67d6b71320aae463376182c5ea7ba951ff2ee8e1c6a5d034dc32"
+    },
+    {
+      "path": "reports/public/tables/risk_by_history_band.csv",
+      "bytes": 551,
+      "sha256": "62b95a2cdeac45e7c10a623738585967f9db1147d43c5cb942f35e01202fafdb"
+    },
+    {
+      "path": "reports/public/tables/risk_by_home_ownership.csv",
+      "bytes": 333,
+      "sha256": "312ce97a8c7188b8c8236387e9648a2289c2ef98906ab82e6b9d5b68a80622a5"
+    },
+    {
+      "path": "reports/public/tables/risk_by_income_band.csv",
+      "bytes": 591,
+      "sha256": "0a724f5efa543e52b746ce26405f40b0c1452b9c1ddc7cba3b1f6487f6a5a3aa"
+    },
+    {
+      "path": "reports/public/tables/risk_by_month.csv",
+      "bytes": 5044,
+      "sha256": "d4376232c29e649d69ba98e54573dc6202466ab1348ac1bd01fe2c8f21172c9a"
+    },
+    {
+      "path": "reports/public/tables/risk_by_purpose.csv",
+      "bytes": 1166,
+      "sha256": "4be9823342684421b572a0240f0870c3cd951a31002876dff42fcfd0d3dae26b"
+    },
+    {
+      "path": "reports/public/tables/risk_by_util_band.csv",
+      "bytes": 545,
+      "sha256": "a794d032efabb20ac3568798a083cefc635a4efd1e6711bef4c2f29452f38fc7"
+    },
+    {
+      "path": "reports/public/tables/risk_deciles.csv",
+      "bytes": 2526,
+      "sha256": "2c7d5f85b313eef7cfccd45232c4f0ab1da6787d36b84baec8bd7d8be8aab80f"
+    },
+    {
+      "path": "reports/public/tables/scenario_exposure.csv",
+      "bytes": 2075,
+      "sha256": "fc9b3a430455dc1a87b473437945321952cb9c838259287b69f6f1dff4d0002e"
+    },
+    {
+      "path": "reports/public/tables/score_drift.csv",
+      "bytes": 107,
+      "sha256": "bdd3199f4882b5a2d2f8bb9063c614d4383453decf61d6336daf8fcfab999187"
+    },
+    {
+      "path": "reports/public/tables/seasoned_term_comparison.csv",
+      "bytes": 197,
+      "sha256": "6c7fbe529168ce2311e65f6a91aa5d28d9c96bd8f2857c63e4b149c0300eca93"
+    },
+    {
+      "path": "reports/public/tables/source_vintage_term.csv",
+      "bytes": 1518,
+      "sha256": "799d12bc3ff67ae060aededbf120bb0dee946e88e50911e50e442e406035815d"
+    },
+    {
+      "path": "reports/public/tables/split_design.json",
+      "bytes": 1408,
+      "sha256": "f598e92be897f431e762e6c461df5c6ec52aa74b1fc9ebf3486b33691b042826"
+    },
+    {
+      "path": "reports/public/tables/train_feature_quality.csv",
+      "bytes": 347,
+      "sha256": "85b9141a37fde6fa7fc19f9616614b906174755339db50b18d7b7d9d8ed14a5c"
+    },
+    {
+      "path": "reports/public/tables/train_spearman.csv",
+      "bytes": 3009,
+      "sha256": "ffe3f9ad5a176a5526de4c2d0da3dfad1e607fba46577a1d7b480915b1f66efb"
+    },
+    {
+      "path": "reports/public/tables/tuning_log.csv",
+      "bytes": 1301,
+      "sha256": "306beaa49ca7da51a2589669a971a03a513bf88a2e719092d2a18bd8b184151c"
+    },
+    {
+      "path": "reports/public/tables/vintage_label_comparison.csv",
+      "bytes": 1073,
+      "sha256": "61a80497977cacfd26c66122d0de6d739245d993f965f5a535529e0c38351811"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 266,
+      "sha256": "b551199389df923608967be12fa67977af88e6a8cea0842502f6b90c711b3ff0"
+    },
+    {
+      "path": "scripts/build_notebook.py",
+      "bytes": 52725,
+      "sha256": "b4e821a192895843dea5db80597ef6d7b304853f15ab8e4ac0d43164c4251bb7"
+    },
+    {
+      "path": "scripts/build_walkthrough.mjs",
+      "bytes": 24685,
+      "sha256": "789d2e6507e3a3fec888b16017259d04cb8ff55588032ed78c8ea729965babe8"
+    },
+    {
+      "path": "scripts/compare_reproduction.py",
+      "bytes": 2311,
+      "sha256": "a334b3577654b888574de450c71e1485c5aaafc7eccf808569e161ec3c6dc566"
+    },
+    {
+      "path": "scripts/fix_chart_workbooks.py",
+      "bytes": 763,
+      "sha256": "ad8285a220f5c4b809e6e6b09b1e17bbc3e0b1fc2b642542642c6c63745e5529"
+    },
+    {
+      "path": "scripts/prepare_lendingclub.py",
+      "bytes": 17729,
+      "sha256": "520a41cf341bc9be2eb2639695fd066a8c2a99e851a8ad6069101ae6e8c39ff6"
+    },
+    {
+      "path": "scripts/verify_public_release.py",
+      "bytes": 3667,
+      "sha256": "e089ca09a303f11e38acac4f0039ae6f051ddb87de8379ca2d36beb09d4c19a0"
+    },
+    {
+      "path": "src/creditrisk/__init__.py",
+      "bytes": 103,
+      "sha256": "28deeff7fdd0905eeaec6ce8237e3992faacfbeb0672953fa285ea7887e0d849"
+    },
+    {
+      "path": "src/creditrisk/cli.py",
+      "bytes": 3227,
+      "sha256": "dabec3a4999d542f85de9a22f946c2397cf9a5ca6fc16b45cbcdf504dd4a6f75"
+    },
+    {
+      "path": "src/creditrisk/cohort.py",
+      "bytes": 5455,
+      "sha256": "0657af813be332ab88aa1338a26e17f2a7d6552ea177963d2e51a3fe6f232a9e"
+    },
+    {
+      "path": "src/creditrisk/common.py",
+      "bytes": 990,
+      "sha256": "5fdc63003d9cc5b4379ccfec396ed36bb181e8d4c485884829d7e5e0e39284d0"
+    },
+    {
+      "path": "src/creditrisk/eda.py",
+      "bytes": 6007,
+      "sha256": "9dc86c050bac73a9ff7cc061f1c556ac455755b16867d881e38514cff7b61376"
+    },
+    {
+      "path": "src/creditrisk/evaluate.py",
+      "bytes": 9635,
+      "sha256": "bab2cb3e7f87ac36c0fd26687c832ee1814a2d472f5f0005b6dce3a33b0f0612"
+    },
+    {
+      "path": "src/creditrisk/extension_figures.py",
+      "bytes": 6305,
+      "sha256": "1176245f392f038339957826e454ed61ad06766da550ad89423f43ec57054458"
+    },
+    {
+      "path": "src/creditrisk/extensions.py",
+      "bytes": 13629,
+      "sha256": "ca490ae9ef2b381a9d0295f99d75f7052a92b2acce7b8b64657c1dedcedcf882"
+    },
+    {
+      "path": "src/creditrisk/features.py",
+      "bytes": 4052,
+      "sha256": "f965ed6b6da639ede5a3b4f4ceea335f77da91720e8a3f3c58b14cd5510aed61"
+    },
+    {
+      "path": "src/creditrisk/figures.py",
+      "bytes": 17883,
+      "sha256": "094a67fceaacc43ec1d457db6cb9fd02c5a58f9e680ae7e765d338882ed8e1f4"
+    },
+    {
+      "path": "src/creditrisk/metrics.py",
+      "bytes": 2707,
+      "sha256": "403bd585947885ca776e58a54d256c2ba902f08e07c3bfec07b890a19e700614"
+    },
+    {
+      "path": "src/creditrisk/models.py",
+      "bytes": 11488,
+      "sha256": "bbc59daa9d1e83e5fa5e262692da6517a606ca8b7c4d8122b0c5165ecfd34033"
+    },
+    {
+      "path": "src/creditrisk/scorecard.py",
+      "bytes": 4866,
+      "sha256": "92fb2b341a2c97f35b387c28f89b644a4ae00011ddbe06069f10072ab68b5646"
+    },
+    {
+      "path": "src/creditrisk/sensitivity.py",
+      "bytes": 1551,
+      "sha256": "12568228327dee195e2898d79ddb34112474cb5feeb3dce5179a9e33d87b4c3a"
+    },
+    {
+      "path": "tests/test_extensions.py",
+      "bytes": 978,
+      "sha256": "bfee64d5a502ca34eee87acaba1dd5a88c5d810f13eec873c1ec94800bea34e5"
+    },
+    {
+      "path": "tests/test_research_protocol.py",
+      "bytes": 4086,
+      "sha256": "0c0cf38f915742a4fed324b7035efa0bafa48a85651fad27462b767234c3e737"
+    },
+    {
+      "path": "tests/test_staging_smoke.py",
+      "bytes": 3299,
+      "sha256": "fed19ea80133227c7731c7a8869090118bb8fcbe924173b3d7ed10e1e2393aaf"
+    }
+  ]
+}

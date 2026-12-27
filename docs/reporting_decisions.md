@@ -1,0 +1,7 @@
+# Decision log
+
+- 2026-12-26: Kaggle v3 data card and historical dictionary checked; exact snapshot date and original terms remain unverified. Primary study restricted to retrospectively seasoned 36-month vintages and canonical resolved status. Observation proxy is latest observed origination month, not a factual snapshot date.
+- Chronological windows and target mapping fixed in the research configuration before model tuning. Holdout outcomes were not used to choose features, parameters, calibration or policy threshold. The staging audit had already exposed full-source aggregated status/vintage counts; this is not prospective preregistration or an as-of-event deployment replay.
+- Model lock recorded sources, split manifest and all ten model hashes before evaluation. No test-based re-fitting or tuning followed evaluation.
+- Reporting-only correction after evaluation: the constant-score threshold flags every loan, leaving no retained observations. Retained outcome rate is undefined, displayed as N/A (not zero). This is recomputed from already-saved confusion counts, not a second model evaluation. A tiny noncanonical status cell is pooled into legacy/other in the public aggregate table. These changes do not modify model predictions or ranking metrics.
+- LightGBM/sklearn emitted a feature-name warning on transformed ndarray predictions. The explicit feature order checks and unchanged pipelines govern each call; no training failure occurred. A broader original data-dictionary and point-in-time validation is still required.

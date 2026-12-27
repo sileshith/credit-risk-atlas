@@ -1,0 +1,12 @@
+{
+  "constraints": {
+    "num__log_income": -1,
+    "num__dti": 1,
+    "num__credit_age_months": -1,
+    "num__delinq_2yrs": 1,
+    "num__inq_last_6mths": 1,
+    "num__pub_rec": 1,
+    "num__revol_util": 1
+  },
+  "note": "Only original numeric columns are constrained. Missingness indicators and one-hot categories are unconstrained. Monotonicity in selected transformed coordinates, not a causal effect."
+}

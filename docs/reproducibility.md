@@ -1,0 +1,11 @@
+# Reproducibility and release controls
+
+See README for commands, configs/research_protocol.json for frozen assumptions, and validation_report.md for executed checks. Use Python 3.13.5 and the direct version pins in requirements-lock.txt. OS-specific and transitive dependencies may differ. A strict staged-byte fingerprint can halt reproduction on a different platform. Investigate rather than silently reset the expected fingerprint.
+
+The stage script streams the compressed input. Source and staged checksums are stored in the configuration. The preparation step creates private chronological partitions and exact fingerprints. Model fit uses no holdout partition, and evaluation validates hashes before reading the holdout. The report script reads only aggregate files. A completed model lock is immutable. A repeat must be executed in a new directory.
+
+Public candidate files are source code, synthetic tests, documentation, aggregate tables, and original aggregate visualizations. Keep data/processed, artifacts/private, raw gzip, individual predictions and audit logs private. No remote repository has been published. Original data redistribution restrictions must be reviewed. The HTML and notebook contain aggregate results only. The initial repeat used exact staging. The v1.1 repeat regenerated staging from the original gzip and repeated extensions, compared 59 aggregate tables with no tolerance failures. It used the same installed environment, not a clean dependency install. Compare independent runs with scripts/compare_reproduction.py.
+
+## Walkthrough deck
+
+The included PowerPoint opens independently of the Python environment. Its source is scripts/build_walkthrough.mjs, which uses the locally provided Artifact Tool JavaScript package and presentation helper (set CREDITRISK_ROOT, CREDITRISK_DECK_WORK and PRESENTATION_SKILL_DIR). The companion scripts/fix_chart_workbooks.py adds an explicit default Arial font to generated embedded chart workbooks; apply it to the rendered candidate before final structure/layout validation. The supplied presentation is the verified exported file. This optional presentation-authoring runtime is separate from the Python experiment and is not part of make reproduce.

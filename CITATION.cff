@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to this research artifact, please cite it as follows."
+title: "CreditRisk Atlas: Historical Consumer Credit Risk"
+authors:
+  - family-names: Hirpa
+    given-names: Sileshi Temesgen
+version: 1.1.0
+date-released: 2026-12-26
+type: software
+abstract: "Retrospective accepted-loan credit risk research with transparent scorecards, machine learning, chronological validation, calibration, and aggregate evidence."
