@@ -1,6 +1,715 @@
 {
   "version": "1.1.0",
   "scope": "sanitized aggregate research artifact",
+  "editorial_integration": {
+    "scope": "Markdown explanations and comment-only code edits. Executable statements, outputs, execution counts and metadata equal the baseline notebook.",
+    "path": "notebooks/00_creditrisk_atlas_research.ipynb",
+    "baseline_commit": "00e2b273b84d5cc4bbd9b285749177c3ad341f58",
+    "baseline_bytes": 4290542,
+    "baseline_sha256": "26ee38c690624f497d0760b36890a7e93ae19b49a087c06494e309bb9b6dcbf1",
+    "cell_digest": "SHA-256 of json.dumps(cell, sort_keys=True)",
+    "added_cells": [
+      {
+        "label": "N00-A3",
+        "id": "atlas-note-missing-representation",
+        "position": 29,
+        "sha256": "84c9744428a8947f0804f65bfc151018a53794794df894acf1a5a0967903cefe"
+      },
+      {
+        "label": "N00-A1",
+        "id": "atlas-note-constant-ap",
+        "position": 39,
+        "sha256": "a6ed367b296705c4b9bee69d7ca532b44356f0abec42eb5d7901569faa2fa9c7"
+      },
+      {
+        "label": "N00-A2",
+        "id": "atlas-note-expected-brier",
+        "position": 43,
+        "sha256": "85d4dc322b18d83feac5ffcd4ead9f76b51df4ef854b25a543cd7ea7e869d7d8"
+      },
+      {
+        "label": "N00-A4",
+        "id": "atlas-note-psi-example",
+        "position": 57,
+        "sha256": "f5d476ab8f9a833c39ff873a4bad01f53b8300db4e30995afc839980381ca9f2"
+      }
+    ],
+    "replaced_cells": [
+      {
+        "id": "4d523697",
+        "kind": "markdown",
+        "original_position": 0,
+        "position": 0,
+        "baseline_sha256": "22c97172b6c2c051206f676b71dae4fc8a3c843f8c3148b09befa11e8980f049",
+        "replacement_sha256": "878cba6bd12f8a73694cb8bb53a4ea6d850f4e9bdd309fdc67031bbb2053f0f7",
+        "labels": [
+          "C00-1"
+        ]
+      },
+      {
+        "id": "ef896d3b",
+        "kind": "comment_only",
+        "original_position": 1,
+        "position": 1,
+        "baseline_sha256": "91d8c415150d7a3268b84f9c262448f909dc6a4cc73fb26ebc5733163053beb8",
+        "replacement_sha256": "0968a665b54697054b7783a18701f1e8eeea9fa4f8d59c020ee8ae522d961ce7",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "64fda9a4",
+        "kind": "comment_only",
+        "original_position": 5,
+        "position": 5,
+        "baseline_sha256": "b63d7631180fc06dfa6ab2fa1dd26129933834ba48263f25110fb469c798d7b7",
+        "replacement_sha256": "1a990bb59419af4b07740b8b4bc1ca1ad9e344309d9b15009b55fe261eed3fee",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "5b094760",
+        "kind": "comment_only",
+        "original_position": 6,
+        "position": 6,
+        "baseline_sha256": "60cbec83961bce86c0582dd0903b662ca76a1ee4ee38d59371de17d29d8cb928",
+        "replacement_sha256": "98f694a923c0c0c8d5f4937dd63847d9548199c9d6be10da063450c8375be431",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "969bb4b1",
+        "kind": "comment_only",
+        "original_position": 8,
+        "position": 8,
+        "baseline_sha256": "9fe4fc135b7d2c74649cec491a66ebf36fa1ff778d5ac6b642d174e959631a4a",
+        "replacement_sha256": "d69dadb3edd42dc6ccbddac1e422b9871a9c7bbef43e498631d1a13626efb5d0",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "45918a06",
+        "kind": "comment_only",
+        "original_position": 10,
+        "position": 10,
+        "baseline_sha256": "6b72b53613f9c573e94d53d2e7f4779fc929185aaee76987feda00952832a4e4",
+        "replacement_sha256": "f1217de5b74d63f4907be315c2615192ea47d3a253d0e2e11534480b1f97f96d",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "04687103",
+        "kind": "comment_only",
+        "original_position": 12,
+        "position": 12,
+        "baseline_sha256": "42399e21b79228e6eb14c147fe8d2bbe59ccdf00a1975b756c972e69ba6a22a3",
+        "replacement_sha256": "909169639a27f6e842c8b0cd702d0d8a5abaf842c0a3873be3ff2eb009c2301f",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "81750479",
+        "kind": "comment_only",
+        "original_position": 14,
+        "position": 14,
+        "baseline_sha256": "a2242fc497ec797675f88d23491e4ffba27e2ab66ebd5f1b7b2d31325b87ea0e",
+        "replacement_sha256": "a441b748983fb8091b485ae19aa65118950e272e553cf533ab155ab5ffbd26e7",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "e3ff30ba",
+        "kind": "comment_only",
+        "original_position": 15,
+        "position": 15,
+        "baseline_sha256": "a8bb16c608bbda9bf90ccfed17812d6fa7864ce7b5e52281b0a39ef6048e5d56",
+        "replacement_sha256": "8256c34bd672913a6790f6c6bf745ef8fde7097ae3798ed218f4d6c781a3e516",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "e3f5ef32",
+        "kind": "comment_only",
+        "original_position": 17,
+        "position": 17,
+        "baseline_sha256": "2534dbf20ea71bc31fea2144de944b2845ec975ee12376cb8661e13ff0516ccd",
+        "replacement_sha256": "e0a1f3bd9d171b918ebdd47c5125587b1389d4bf8eb19cda62f0c9e5fb969001",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "30296b21",
+        "kind": "comment_only",
+        "original_position": 19,
+        "position": 19,
+        "baseline_sha256": "91ba5de7ba892d01bfc28d4d2ae08a85d04adebd7008eaf68989c7771af5e8d7",
+        "replacement_sha256": "e1e339aca3137a8caa834cd22ca49b1dfd2a1830b78b6599692f0fc6a87babe9",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "810ac360",
+        "kind": "comment_only",
+        "original_position": 21,
+        "position": 21,
+        "baseline_sha256": "10d26f19fd35f12a01b0a8c5aaccc898cc4ae358dd645ba069cd4b5823a898af",
+        "replacement_sha256": "7fa0a763e82d26294b0e839752d762215422d0bf8ca14df7a0edfd2a6060426a",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "d77bc594",
+        "kind": "comment_only",
+        "original_position": 23,
+        "position": 23,
+        "baseline_sha256": "5067b3395c27b4889eb4634e7de17042033790b31dc63f58a54860b514c6379a",
+        "replacement_sha256": "a33636af0908f34dbec7354c75bdd89af5c9f92bba06978eafd1a90ac00b8776",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "21ede3ac",
+        "kind": "comment_only",
+        "original_position": 25,
+        "position": 25,
+        "baseline_sha256": "8582b1aa5eb89fd49f76c394993becab146b55dc7954058c768e8e2f781fcaa8",
+        "replacement_sha256": "c748166288a95c72d8a4b10b6dc1cb6f4d12d70a0923a4342bb71c3c4bec8b7c",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "7b97bc74",
+        "kind": "markdown",
+        "original_position": 26,
+        "position": 26,
+        "baseline_sha256": "86a7af5df8bc73fd114b6d7f8ac9bc954d6facbd2f9b7502ad57cb9352748326",
+        "replacement_sha256": "7806924ed21d07647bd369b5058037db28269c1832308d3e2ff63013b72edbfe",
+        "labels": [
+          "C00-6"
+        ]
+      },
+      {
+        "id": "9b2de02a",
+        "kind": "comment_only",
+        "original_position": 27,
+        "position": 27,
+        "baseline_sha256": "3d9f6ea08ad10ea5c301f8e5892903158e2d76a232d12ae4ddf5e46379b2bec6",
+        "replacement_sha256": "5121487596278fdb30ae6c4832fbb22e31fcb2c80c23b563470087bc3a53ad63",
+        "labels": [
+          "C00-4"
+        ]
+      },
+      {
+        "id": "6fa79b85",
+        "kind": "markdown",
+        "original_position": 28,
+        "position": 28,
+        "baseline_sha256": "5aec279ce053e6ad32c62318b56d9915c95851b5073c51afcfb0dcac0086b9ea",
+        "replacement_sha256": "6ce79f8c18d0728a0ec4b8506315644f3b24413c7727c26a4eb2be7afb1a3931",
+        "labels": [
+          "H00-5.2",
+          "M00-log",
+          "C00-3"
+        ]
+      },
+      {
+        "id": "b7fe94a4",
+        "kind": "comment_only",
+        "original_position": 29,
+        "position": 30,
+        "baseline_sha256": "3181d354e8361b7ad83ec72844298afeb9a71f1b5fddd606ff2870bf22369d52",
+        "replacement_sha256": "6e1bbdd0d25ae7d1da3ec21f27c959dec5ee1dde02e15250d460a2b4b89f39e7",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "1be94640",
+        "kind": "comment_only",
+        "original_position": 31,
+        "position": 32,
+        "baseline_sha256": "0834787c799a92a0038113d9cd0ce4981dbc83f80454f8a329004558d0523d92",
+        "replacement_sha256": "49711423151e03cec8e8574943bae51f89bc3327253a43d9d2b601db59b8925c",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "8bc0ac94",
+        "kind": "comment_only",
+        "original_position": 32,
+        "position": 33,
+        "baseline_sha256": "d1a5c9a44aab2e81b478dd4343109883c9aec07fb2af3bd61df7655b19311af7",
+        "replacement_sha256": "f4ea2745cc88aa0a389c0e04a19a5403255a3885171417046052c94d1e46c06f",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "20852ef7",
+        "kind": "comment_only",
+        "original_position": 34,
+        "position": 35,
+        "baseline_sha256": "bb7f074dc651e8d7b8c1a48b9c1f730a05f5117dbdee6ce95df59603703f303e",
+        "replacement_sha256": "edadde5b1fa04da3a86cc0f338b3ebdcfff5cd1323b603973c3f75873ebda1d5",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "34774114",
+        "kind": "comment_only",
+        "original_position": 35,
+        "position": 36,
+        "baseline_sha256": "d66f08ca4297e7f60cb0670c0700f1533ce60267bfae07551d5d1daa19ead012",
+        "replacement_sha256": "8abd82e0d9d35a67ffb48d9cb58182a35bcef3d15d84c0fa68dd9306ae0d17a7",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "b1c482d4",
+        "kind": "comment_only",
+        "original_position": 36,
+        "position": 37,
+        "baseline_sha256": "793f6bc166e989dd0d571c3c9cbf9b6430f232e2a62e71efea5ea1bace6d75e8",
+        "replacement_sha256": "506cdf1afdfd0aa028c2598540de4f7cd32d8817cff070db612f35bb41f462a3",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "ac4acc3a",
+        "kind": "comment_only",
+        "original_position": 39,
+        "position": 41,
+        "baseline_sha256": "e840d76b45c152f45412028efd631e87af4d065a846267efc966534708932ad6",
+        "replacement_sha256": "cd30358c19dd6a44a998ede186490a6644ecf24b45b4a380c167d3f220085d74",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "dbac4daa",
+        "kind": "comment_only",
+        "original_position": 41,
+        "position": 44,
+        "baseline_sha256": "08c12a7f0bc7821c204d11d3724cb15224e00feec87a04f7a8aded3206646591",
+        "replacement_sha256": "a82cfb846f14baf56da48ce6e38a5101d81c119e7df9f5dafa5c609b12f133d2",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "cf591b28",
+        "kind": "comment_only",
+        "original_position": 43,
+        "position": 46,
+        "baseline_sha256": "fed7e650f2f480225c945fee5095799f01c36bbd10c3686e24a51ee33ad6d805",
+        "replacement_sha256": "f116d900d6652ba38eae3c68fc797c95cd328bc86d988e1fb28d2a8d76b154de",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "933da89a",
+        "kind": "comment_only",
+        "original_position": 44,
+        "position": 47,
+        "baseline_sha256": "37c19ad6c0f92365f775f2730a982dcb3e002454759bbe2fd5389277ae9ff10e",
+        "replacement_sha256": "5f690b5fdcff1c3ec1debc16b9a69c49116bb7de8e3390ea7e3d7994d0a265de",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "bed4d597",
+        "kind": "comment_only",
+        "original_position": 46,
+        "position": 49,
+        "baseline_sha256": "8d834ce829d42fe7109ca1cd16dad0cf32b212f063afd33344e2e92b466fb91f",
+        "replacement_sha256": "6ff4832af4454af656f7b07d4c0fedefe98ac5294886f9afe18f10f386c536dc",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "07300fdf",
+        "kind": "comment_only",
+        "original_position": 47,
+        "position": 50,
+        "baseline_sha256": "fff26fc94c17e8fd026cc83ebb340be8140e0f87513c4da2dfeaa32245082cef",
+        "replacement_sha256": "07ef9fae046eb796db3cb389ed8cff92551b04d723a7e9dbea7452dfac3fc0ed",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "e0221c1e",
+        "kind": "comment_only",
+        "original_position": 48,
+        "position": 51,
+        "baseline_sha256": "934b3766c4e338d41c126d3631f635a8b8847e39c4614c561c5740cc79bbe093",
+        "replacement_sha256": "8e502ea6833b693aba6a397a46d6d9df869c7d33b44b785357f6a32fe920d101",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "71de0644",
+        "kind": "comment_only",
+        "original_position": 50,
+        "position": 53,
+        "baseline_sha256": "11efa774bcbd25b4fe627943cfad37bec10ff76af1c082fe8da55db22c3281e5",
+        "replacement_sha256": "44ef369ae61b5b30944e9e6a50e4ecd5fb3b5afb7b23d99989a1fdca660b0b89",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "e7394da6",
+        "kind": "comment_only",
+        "original_position": 51,
+        "position": 54,
+        "baseline_sha256": "fa5fead264594a1a00ee57e3a952261d373eec05deb5545709102a7911e075ee",
+        "replacement_sha256": "07a9d7f7ce52a201c99aa0471cfd3b912e78c9b2b0e5867c5f3289e6a63e9af9",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "7afa57af",
+        "kind": "comment_only",
+        "original_position": 52,
+        "position": 55,
+        "baseline_sha256": "e8dea1aedf1336985c1a9bb47d55fe3dc9ba063601a745495e729710a90b1837",
+        "replacement_sha256": "adbce0a524b890df3852b25aeaaa4db15b2a65363e19f74a7d7985aa5580df19",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "140ac7da",
+        "kind": "markdown",
+        "original_position": 53,
+        "position": 56,
+        "baseline_sha256": "576e0828cabcad6f88ddd4d7a825ae0ea2163c22e6418bb3726d1fe49752a6a1",
+        "replacement_sha256": "c6b6c454ec4f92892c97ed99402c96c839012fe1659e7508b6700a47c5308a66",
+        "labels": [
+          "C00-5"
+        ]
+      },
+      {
+        "id": "4c7a378b",
+        "kind": "comment_only",
+        "original_position": 54,
+        "position": 58,
+        "baseline_sha256": "e0649fc5cdc2d2b6bce006eaa95d4453572933c90332fb9e9e34e07fc7812c85",
+        "replacement_sha256": "06820087189c7756a701f569e8e65c4738bb57d18f5e22f240af956b36d067b9",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "5919a372",
+        "kind": "comment_only",
+        "original_position": 55,
+        "position": 59,
+        "baseline_sha256": "3afe8e27885a3b58eef1f82edd330ebfc272582f9560757525af84b42f68f2dd",
+        "replacement_sha256": "e02ef65ceabb44f2b9900fd648b9eb4fc6bc142f08617623827469d7eef3df07",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "164a7abf",
+        "kind": "comment_only",
+        "original_position": 56,
+        "position": 60,
+        "baseline_sha256": "85bff175f6ed0975338f673fa54d0736201288e651a177a5906fb9b0d0b69a4d",
+        "replacement_sha256": "b53410d0986bfac1d7a7865ab676bb5fcafb9f89dce6b34e9b18dce89a3942a2",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "efa5e7be",
+        "kind": "comment_only",
+        "original_position": 58,
+        "position": 62,
+        "baseline_sha256": "eb80af5c97c9e8b4a312ea62bf92032a6b187d6f70f282046fbeea5f090d6385",
+        "replacement_sha256": "8848420732fc0c444dcf4b47dfaec16654ddb6134b3dd45ee4161832c492a60c",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "0cdb32ac",
+        "kind": "comment_only",
+        "original_position": 59,
+        "position": 63,
+        "baseline_sha256": "99c0004089240e191fbad40ace9fa7cee9e7507bfd22dede5decd862b2cbb75f",
+        "replacement_sha256": "757f3ba27d1d58f94da484014259fe5352fb127f8c3775b4f43fe5c89cfb9714",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "b70e6ff0",
+        "kind": "comment_only",
+        "original_position": 61,
+        "position": 65,
+        "baseline_sha256": "c52a69e39e0eff902063d2b4ac67d6757bedc39cee81d716cd66f214be288cb8",
+        "replacement_sha256": "20cff0bf3c7b774665fa0a6c27d16053f949d63906a839fa404219fd8c780740",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "223cfefb",
+        "kind": "comment_only",
+        "original_position": 62,
+        "position": 66,
+        "baseline_sha256": "f190ce17768257cf95ade7cc550886e19b3105e6530c9d8b4dc01d4b4e3a21ed",
+        "replacement_sha256": "1d5e4f35ef5416f3a6f9c7a39db0c4e71fac13e087bc9b81e6d28f44e24ec227",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "46ef04c5",
+        "kind": "comment_only",
+        "original_position": 64,
+        "position": 68,
+        "baseline_sha256": "9f9e2db124d89f081ac1863a52a4a45af988b2759ea824c422e6c49c4337fa32",
+        "replacement_sha256": "93a64b21a7cc39f3ac4958d633e87e9875b75f1f8b4537f37bad3c0d1d6022ca",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "c9e5a26c",
+        "kind": "comment_only",
+        "original_position": 65,
+        "position": 69,
+        "baseline_sha256": "f43b74250fc2f5c1e809f935708744cf304e121ef8845a3bf13e3a83f707230e",
+        "replacement_sha256": "587fb5f85a517e51316fc8bf7f9b9a8cc664bdc3d22c08a183697f4c5ff60e77",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "1c6febc2",
+        "kind": "comment_only",
+        "original_position": 67,
+        "position": 71,
+        "baseline_sha256": "f17fcc426ed43b3da6f978cf87fb14ce7480ac8ed26987aa405e8f43742b0397",
+        "replacement_sha256": "be2a96ed8c654b552327f861b81e2617962326d48d924fa8d244160529e93b90",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "10cbf80e",
+        "kind": "comment_only",
+        "original_position": 68,
+        "position": 72,
+        "baseline_sha256": "ab4583c10549f57110e108bea872965b0260375f14445b253e4f8d26f8468fe1",
+        "replacement_sha256": "839296bd3f58bbb66d0669a285aa032dc417d6393ccda40dd42303fbb11dfddd",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "6f7ae137",
+        "kind": "comment_only",
+        "original_position": 69,
+        "position": 73,
+        "baseline_sha256": "25b952cee30ea869588411a8e9eccfe7f0bb72aef0fb7b6261b1e66945219f87",
+        "replacement_sha256": "57314c007ccfcef0d255b93fbc7202ddd9ef6d9b6b3863c12e13d518e44e2fb5",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "f5fb80a3",
+        "kind": "comment_only",
+        "original_position": 70,
+        "position": 74,
+        "baseline_sha256": "1df3af20950f83fd095ce18084a92a24c1de34c9029a8803d5cd5619c3bf7dac",
+        "replacement_sha256": "fe41539f56d12a289ead322663f3532a7e148980c0300d6b79bd20cd68320e40",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "c2496240",
+        "kind": "comment_only",
+        "original_position": 71,
+        "position": 75,
+        "baseline_sha256": "f442d9f4510ee8d6a8eddbfba780be589a20a69e856e6497cfd7825f2b3f3948",
+        "replacement_sha256": "a091c145cfa61c542e04bdc675cebb4b4b38ae8273e78f484dd69ab7dabe299f",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "4bd228f4",
+        "kind": "comment_only",
+        "original_position": 73,
+        "position": 77,
+        "baseline_sha256": "29cf25a6c511a68ff7bc22d037f665a82f02aa310338e3ccd76992df0d391069",
+        "replacement_sha256": "9d3cab62877836ef7a7621bcafa4fb4aebd8f09b2b537c17269004b298ba8f3d",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "1e96e46e",
+        "kind": "comment_only",
+        "original_position": 74,
+        "position": 78,
+        "baseline_sha256": "007a2be0e0059d480d3e1280668e9d0a92992d204f067fd90f1592b7558137b6",
+        "replacement_sha256": "2d21529097501d3d9d12e05b7e70909a794d70bf4e47e31305ab188db563bedf",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "b872bc08",
+        "kind": "comment_only",
+        "original_position": 75,
+        "position": 79,
+        "baseline_sha256": "96acb810f8abd1a494a51cf07ab187459f12141aa179d40c3d22c7950eb82c92",
+        "replacement_sha256": "9d6bd3f1053455e995a6479a3d595f3610af257977981c234d94d87574d49cef",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "c6a94f35",
+        "kind": "comment_only",
+        "original_position": 76,
+        "position": 80,
+        "baseline_sha256": "2498475fdbd8e3caea35cb20fa5d0780d904ff1b70eb5346ef465e1b0fcd02b5",
+        "replacement_sha256": "d57befd1d65ccc139d11f58142f95a96f2d51b0cc6e6a55cabfe4aec506e4042",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "e8a108b0",
+        "kind": "comment_only",
+        "original_position": 77,
+        "position": 81,
+        "baseline_sha256": "9ce90fce18d6e705ec0094a4d59e8fb1ea1887408500723730d3d1737ae77d79",
+        "replacement_sha256": "0a4b68fb5c0fc2d485d3611f1555c4b624e6332a630bffa0c152f3ab16b4a800",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "22f1aee2",
+        "kind": "comment_only",
+        "original_position": 78,
+        "position": 82,
+        "baseline_sha256": "2e6778a265611e13498e79c4c487a1952e7732824692dd0558afb49547fa55e0",
+        "replacement_sha256": "93b5c5e426a77c1fcb30ffe2a0d630ffa9cd80f099cdb25189ee36a12a8b9d40",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "3b0e5543",
+        "kind": "comment_only",
+        "original_position": 80,
+        "position": 84,
+        "baseline_sha256": "447b3de7b55bd8662f0e215230cc20175dd528cb6a1f8f5ee1abe1ef44b6c76f",
+        "replacement_sha256": "5feb08dda26fbecd9bb02868676a912e8c8ed727bede873e7dd80db1c9cc3cc7",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "4c4a2791",
+        "kind": "comment_only",
+        "original_position": 81,
+        "position": 85,
+        "baseline_sha256": "8e2b77fa291c1a32dcbb51afec17ab859de57638ee29edf4261f705663186714",
+        "replacement_sha256": "a2b28a6282e9e9bc94cb172dd779bf269b49e3d8e9451c756ba517d2a94b7ddd",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "a6a145f6",
+        "kind": "comment_only",
+        "original_position": 83,
+        "position": 87,
+        "baseline_sha256": "e111a08b3e9a3740809dcf0013f59caeb7b9d65a55439de4ab62db7edaa7e9e5",
+        "replacement_sha256": "d455e8bbf3bba8e701e199a08957ad049251f5bf461d0eceb176e94996f83592",
+        "labels": [
+          "comments restored"
+        ]
+      },
+      {
+        "id": "42564c03",
+        "kind": "markdown",
+        "original_position": 85,
+        "position": 89,
+        "baseline_sha256": "760ae90ba5111b301731cdc65137dc56815be7dfe04ba33790c3afa9e84ec71f",
+        "replacement_sha256": "4f61ea32c1df26b28f77555818276a4dd78f07b0fa06b7a012373770b3b7afc1",
+        "labels": [
+          "M00-A1",
+          "M00-A1b",
+          "M00-A2",
+          "M00-A2b",
+          "M00-A3",
+          "M00-A5",
+          "M00-A5k",
+          "C00-2",
+          "M00-A5b",
+          "M00-A6",
+          "M00-A6w",
+          "M00-A6e"
+        ]
+      },
+      {
+        "id": "47528e4a",
+        "kind": "markdown",
+        "original_position": 86,
+        "position": 90,
+        "baseline_sha256": "49d895fe8b0d8892797237c1f4b40254281541d16f2bca409473586b157bcac1",
+        "replacement_sha256": "8f9b0c312ddef01c8b4e2f26a34025d93c36b83e355ec287275eb9a6b047d727",
+        "labels": [
+          "M00-B1"
+        ]
+      },
+      {
+        "id": "11ba9ea6",
+        "kind": "comment_only",
+        "original_position": 87,
+        "position": 91,
+        "baseline_sha256": "2eb4ae72be1339caee9627a2348276d5fd3a30199ec74a3fea85f7d32d6e448b",
+        "replacement_sha256": "44fcefa259ffe0566b5e23dc0e5d9802cd56f8c8959ea57f31b6ffd73edfb6a7",
+        "labels": [
+          "comments restored"
+        ]
+      }
+    ]
+  },
   "files": [
     {
       "path": ".github/workflows/synthetic-tests.yml",
@@ -79,8 +788,8 @@
     },
     {
       "path": "notebooks/00_creditrisk_atlas_research.ipynb",
-      "bytes": 4290542,
-      "sha256": "26ee38c690624f497d0760b36890a7e93ae19b49a087c06494e309bb9b6dcbf1"
+      "bytes": 4313843,
+      "sha256": "b97c902b935eadecae3df6ea86b8b7c2bd380beacb862ae66a40354d126da102"
     },
     {
       "path": "pyproject.toml",
